@@ -1,0 +1,25 @@
+
+- IPython = interactive python
+
+- Install the ipython module into a PyCharm project, the same way you would install any other module. Then PyCharm uses IPython in the python console.
+
+- How to tell if you're using IPython:
+    - in basic python, the prompt is: >>>
+    - in IPython, the prompt is: In[1]:
+
+- How to get overviews of IPython
+    - general overview: ?
+    - quick reference: %quickref
+    - more information on 'magic' commands: %magic
+
+- IPython provides help on modules and functions, e.g.,
+    import numpy as np
+    np.array?
+    np.array??  #  possibly more detailed help
+
+- You can enter shell commands at the IPython prompt, e.g.,
+    pwd
+    ls
+    cd /Users/rfm/Desktop
+
+- IPython also has tab completion for function names, function arguments, and filenames.

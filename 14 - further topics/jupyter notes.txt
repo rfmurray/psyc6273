@@ -1,0 +1,23 @@
+
+Jupyter notebooks can include markdown text, executable python code, and results of running code, such as plots and data. They can be useful for creating tutorials, or for documenting the results of running analysis code.
+
+Here are a few basic features of Jupyter notebooks.
+
+In PyCharm, create a Jupyter notebook in the editor panel by choosing File / New ..., and choosing 'Jupyter Notebook'.
+
+A notebook consists of 'cells' that contain markdown text or code.
+
+The notebook editor has two modes: command mode, and edit mode. In command mode you can run or reorganize whole cells, and in edit mode you can edit the contents of individual cells. In command mode, press enter to switch to edit mode. In edit mode, press escape to switch to command mode.
+
+In command mode, you can run the following commands.
+
+a     create a new cell above the current cell
+b     create a new cell below the current cell
+m     convert the current cell into a markdown cell
+y     convert the current cell into a code cell
+dd    delete the current cell
+
+In either mode (command or edit), you can run the following commands.
+
+shift-Enter     run current cell and switch to cell below
+ctrl-Enter      run current cell and stay in it
